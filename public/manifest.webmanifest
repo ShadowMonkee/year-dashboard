@@ -1,0 +1,9 @@
+{
+  "name": "Year Dashboard",
+  "short_name": "Year Dashboard",
+  "start_url": "/#/today",
+  "display": "standalone",
+  "background_color": "#0a1222",
+  "theme_color": "#0a1222",
+  "icons": [{ "src": "/icon.svg?v=4", "sizes": "any", "type": "image/svg+xml" }, { "src": "/icon-512.png?v=4", "sizes": "512x512", "type": "image/png" }]
+}

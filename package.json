@@ -1,0 +1,23 @@
+{
+  "name": "year-dashboard",
+  "version": "1.0.0",
+  "description": "Private, self-hosted life planner for one person, a couple or a family: goals, habits, calendar, meals, chores, money and an optional AI assistant.",
+  "license": "MIT",
+  "keywords": ["self-hosted", "life-planner", "personal-dashboard", "family-dashboard", "habit-tracker", "goal-tracker", "budget", "local-first", "ollama"],
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "setup": "node --disable-warning=ExperimentalWarning server/setup.js",
+    "demo": "node --disable-warning=ExperimentalWarning server/demo.js",
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "autostart": "node server/autostart.js on",
+    "autostart-off": "node server/autostart.js off",
+    "restart": "node server/autostart.js restart",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "status": "node server/autostart.js status",
+    "reset-password": "node server/auth-cli.js reset",
+    "api-key": "node server/auth-cli.js api-key",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js"
+  }
+}

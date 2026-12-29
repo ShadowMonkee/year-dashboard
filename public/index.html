@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1222">
+  <script src="/look.js"></script>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Year Dashboard">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg?v=4" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon-180.png?v=4">
+  <title>Year Dashboard</title>
+  <link rel="stylesheet" href="/palettes.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Main">
+    <a class="brand" href="#/today"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">Year Dashboard</span><span class="brand-year"></span></span></a>
+    <button class="side-add" data-global="palette-add" aria-label="Add something"></button>
+    <button class="side-search" data-global="palette" aria-label="Search and jump"><span class="side-search-label">Search</span><kbd>⌘K</kbd></button>
+    <nav class="side-nav" aria-label="Sections"></nav>
+    <div class="side-looks"></div>
+    <div class="side-user"></div>
+  </aside>
+  <header class="topbar">
+    <a class="brand mobile-only" href="#/today"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">Year Dashboard</span></a>
+    <form class="catch-bar"><input class="catch-input" type="text" placeholder="Catch a thought, sort it later" aria-label="Catch a thought" autocomplete="off" enterkeyhint="done"></form>
+    <a class="icon-btn mobile-only top-chat" href="#/assistant" aria-label="Assistant" hidden></a>
+    <div class="seg owner-switch" role="radiogroup" aria-label="Show items for"></div>
+  </header>
+  <main id="view" tabindex="-1"><p class="loading">Loading…</p></main>
+  <nav class="tabbar" aria-label="Sections"></nav>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

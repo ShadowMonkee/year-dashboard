@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Year Dashboard: free, self-hosted life planner for couples and families</title>
+<meta name="description" content="A private planner for goals, habits, calendar, meals, chores, budget and trips. Free and open source. It runs on your own computer, with no cloud and no account.">
+<link rel="canonical" href="https://shadowmonkee.github.io/year-dashboard/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Year Dashboard: a private life planner for you and your family">
+<meta property="og:description" content="Goals, habits, calendar, meals, chores and money on one page. Free, open source, on your own computer.">
+<meta property="og:url" content="https://shadowmonkee.github.io/year-dashboard/">
+<meta property="og:image" content="https://shadowmonkee.github.io/year-dashboard/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Year Dashboard","applicationCategory":"LifestyleApplication","operatingSystem":"macOS, Linux","description":"Private, self-hosted life planner for goals, habits, calendar, meals, chores, budget and trips.","url":"https://shadowmonkee.github.io/year-dashboard/","image":"https://shadowmonkee.github.io/year-dashboard/img/social.png","license":"https://opensource.org/license/mit","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+<style>
+:root { color-scheme: dark; --bg: #0a1222; --panel: #121e35; --text: #eef1f6; --muted: #a5b0c4; --metal: #c3ccda; --line: rgb(214 226 246 / 0.14); --serif: Optima, "Avenir Next", Candara, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; }
+main, footer { width: min(1120px, 100% - 40px); margin-inline: auto; } img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; margin: 0; } h1 { font-size: clamp(38px, 6.4vw, 68px); max-width: 15ch; } h2 { font-size: clamp(27px, 3.6vw, 38px); } h3 { margin: 16px 0 4px; font-size: 18px; } p { margin: 0; color: var(--muted); max-width: 62ch; } a { color: var(--text); }
+.top { padding: 64px 0 44px; display: grid; gap: 22px; } .top p { font-size: 20px; } .go { display: flex; gap: 12px; flex-wrap: wrap; } .btn { padding: 12px 20px; border-radius: 4px; background: var(--metal); color: #101a2d; font-weight: 600; text-decoration: none; } .btn.ghost { background: none; color: var(--text); border: 1px solid var(--line); } a:focus-visible { outline: 2px solid var(--metal); outline-offset: 3px; }
+section { padding: 64px 0 0; } section > h2 + * { margin-top: 24px; } .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 34px 26px; } .looks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 18px; }
+pre { overflow-x: auto; margin: 0; padding: 20px 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; font: 15px/1.7 ui-monospace, Menlo, Consolas, monospace; } pre + p { margin-top: 16px; } .phones { max-width: 760px; }
+footer { padding: 72px 0 48px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>A private life planner for you and your family</h1>
+    <p>Goals, habits, calendar, meals, chores, money and trips on one page. Free and open source. It runs on your own computer, with no cloud and no account.</p>
+    <div class="go"><a class="btn" href="https://github.com/ShadowMonkee/year-dashboard">Get it on GitHub</a><a class="btn ghost" href="#try">Try the demo</a></div>
+  </header>
+  <img src="img/today-sapphire.webp" width="1600" height="1000" alt="The Today page: a watch dial for the whole year, with a stone for each habit" fetchpriority="high">
+  <section><h2>One place instead of six apps</h2>
+    <div class="grid">
+      <div><img loading="lazy" src="img/goals.webp" width="1600" height="1000" alt="Yearly goals sorted by life area"><h3>Goals for the year</h3><p>Track them by a number, by small steps or by a savings goal.</p></div>
+      <div><img loading="lazy" src="img/habits.webp" width="1600" height="1000" alt="Habit tracker with streaks"><h3>Habits that light up</h3><p>One tap to log. Streaks, a timer and a heat map show how it goes.</p></div>
+      <div><img loading="lazy" src="img/calendar.webp" width="1600" height="1000" alt="Shared family calendar"><h3>A shared calendar</h3><p>Appointments, tasks and deadlines, for each person or for everyone.</p></div>
+      <div><img loading="lazy" src="img/money.webp" width="1600" height="1000" alt="Household budget and savings plan"><h3>A household budget</h3><p>Fixed costs, budgets, debts and savings, and what is free to spend. It never connects to your bank.</p></div>
+      <div><img loading="lazy" src="img/household.webp" width="1600" height="1000" alt="Chores that take turns"><h3>Chores with turns</h3><p>The app knows whose turn it is. Each finished chore switches on a light in the house.</p></div>
+      <div><img loading="lazy" src="img/travel.webp" width="1600" height="1000" alt="Trip planner with a countdown"><h3>Trips</h3><p>Day plan, bookings, packing list and budget for each journey.</p></div>
+    </div></section>
+  <section><h2>Also on your phone</h2><img class="phones" loading="lazy" src="img/phones.webp" width="1500" height="1046" alt="Year Dashboard on a phone"></section>
+  <section><h2>Three looks, or make your own</h2><div class="looks"><img loading="lazy" src="img/today-sapphire.webp" width="1600" height="1000" alt="Sapphire: blue and platinum"><img loading="lazy" src="img/today-emerald.webp" width="1600" height="1000" alt="Emerald: green and gold"><img loading="lazy" src="img/today-porcelain.webp" width="1600" height="1000" alt="Porcelain: white and dark red"></div></section>
+  <section><h2>An AI assistant, only if you want one</h2><p>Connect a local model with Ollama or LM Studio, or an online one such as Claude, ChatGPT, Gemini or Grok. It suggests changes as cards. Nothing happens without your tap.</p></section>
+  <section id="try"><h2>Try it in one minute</h2>
+<pre>git clone https://github.com/ShadowMonkee/year-dashboard.git
+cd year-dashboard
+npm run demo</pre>
+    <p>You need Node.js 22.13 or newer on a Mac or a Linux computer. The demo has invented people and keeps nothing.</p></section>
+</main>
+<footer>Year Dashboard is free under the MIT license. <a href="https://github.com/ShadowMonkee/year-dashboard/blob/main/docs/guide.md">Read the full guide</a></footer>
+</body>
+</html>
